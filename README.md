@@ -1,8 +1,8 @@
 # Clash Sub Pipeline
 
 <!-- STATS_BADGE_START -->
-![Update](https://img.shields.io/badge/Updated-2026--12--24_03%3A17%3A13-green.svg?style=flat-square)
-![Nodes](https://img.shields.io/badge/Valid_Nodes-485-orange.svg?style=flat-square)
+![Update](https://img.shields.io/badge/Updated-2026--12--24_08%3A45%3A48-green.svg?style=flat-square)
+![Nodes](https://img.shields.io/badge/Valid_Nodes-477-orange.svg?style=flat-square)
 ![Sources](https://img.shields.io/badge/Active_Sources-9-blue.svg?style=flat-square)
 <!-- STATS_BADGE_END -->
 
